@@ -1,21 +1,23 @@
-# Autonomous Driving: TurtleBot AutoRace (ROS)
+<p align="center"><img src="assets/banner.svg" alt="TurtleBot AutoRace" width="100%"></p>
 
-A TurtleBot that drives autonomously through the five missions of the ROBOTIS AutoRace track, using camera-based perception and ROS navigation.
+> A TurtleBot that drives autonomously through the five missions of the ROBOTIS AutoRace track, using camera-based perception and ROS navigation.
 
-## Goal
+## 🎯 Goal
 Complete all AutoRace missions autonomously: traffic lights, intersection, construction zone, level crossing and tunnel.
 
-## Methods
-- **Traffic lights:** HSV colour masks for red, yellow and green, then circle detection in a region of interest to recognise the light state.
-- **Intersection:** camera-based detection of intersections and the available directions (left, right, straight).
-- **Construction zone:** lane following with obstacle detection; the robot swerves into the opposite lane and returns after passing.
-- **Level crossing:** detection of the stop sign and crossing bar; the robot waits until the gate opens.
-- **Tunnel:** map-based navigation through an obstacle area without lane markings.
+## 🏁 Mission board
+| Mission | How the robot solves it |
+|---|---|
+| 🚦 **Traffic lights** | HSV colour masks for red, yellow and green, then circle detection in a region of interest to recognise the light state. |
+| 🔀 **Intersection** | camera-based detection of intersections and the available directions (left, right, straight). |
+| 🚧 **Construction zone** | lane following with obstacle detection; the robot swerves into the opposite lane and returns after passing. |
+| 🚂 **Level crossing** | detection of the stop sign and crossing bar; the robot waits until the gate opens. |
+| 🚇 **Tunnel** | map-based navigation through an obstacle area without lane markings. |
 
-## Tools
+## 🧰 Stack
 ROS 2 · TurtleBot3 · OpenCV · Python · Gazebo
 
-## Code
+## 💻 Code
 A clean reimplementation (2026) of the mission logic as a ROS 2 Python package, written with AI assistance. It is not the originally submitted code.
 
 ```
