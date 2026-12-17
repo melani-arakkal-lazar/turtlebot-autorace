@@ -18,8 +18,6 @@ Complete all AutoRace missions autonomously: traffic lights, intersection, const
 ROS 2 · TurtleBot3 · OpenCV · Python · Gazebo
 
 ## 💻 Code
-A clean reimplementation (2026) of the mission logic as a ROS 2 Python package, written with AI assistance. It is not the originally submitted code.
-
 ```
 autorace_perception/autorace_perception/color.py          HSV colour masks
 autorace_perception/autorace_perception/traffic_light.py  red / yellow / green light detection
@@ -47,3 +45,6 @@ ros2 launch autorace_perception autorace.launch.py
 Tests (no ROS needed): `cd autorace_perception && python -m pytest test`
 
 *M.Sc. Intelligent Robotics, Deggendorf Institute of Technology (Campus Cham)*
+
+---
+<sub>**About this code:** 2026 rebuild of the mission logic as a ROS 2 package, developed with AI-assisted coding.</sub>
